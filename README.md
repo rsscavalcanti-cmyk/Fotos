@@ -29,6 +29,17 @@ Para o desenvolvimento deste projeto, foram selecionadas as seguintes tecnologia
 - **Lucide React**: Uma coleção de ícones SVG leves e personalizáveis que contribuem para a clareza e a estética da interface.
 - **shadcn/ui**: Uma coleção de componentes de UI reutilizáveis e acessíveis, construídos sobre o Tailwind CSS.
 
+## Prancha de Comunicação (CAA)
+
+O repositório também inclui `comunicacao.html`, uma **prancha de Comunicação Aumentativa e Alternativa (CAA)** pensada para crianças autistas, no estilo PECS:
+
+- Cartões grandes com pictogramas, organizados por categorias com cores fixas (convenção de Fitzgerald): começar a frase (amarelo), necessidades (laranja), sentimentos (azul), brincar/ações (verde) e social (rosa).
+- Ao tocar um cartão, a palavra é **falada em voz alta** (síntese de voz do navegador) e adicionada à **faixa de frase** no topo — a criança monta frases como "Eu quero" + "comer" e toca ▶ para ouvir a frase inteira.
+- Alternador de idioma **Português ⇄ Inglês**, tom de confirmação suave (com botão de mudo) e design sensorialmente calmo, sem animações bruscas.
+- Arquivo único, sem dependências externas: basta abrir `comunicacao.html` em qualquer navegador moderno (ou acessar `/comunicacao.html` no site publicado).
+
+> Nota: a ferramenta é um apoio à comunicação e não substitui acompanhamento profissional (fonoaudiologia/terapia).
+
 ## Instruções para o Usuário
 
 O código-fonte completo deste projeto está disponível para download. Para visualizar ou fazer futuras modificações, siga os passos abaixo:
